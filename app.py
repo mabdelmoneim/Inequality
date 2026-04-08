@@ -29,8 +29,11 @@ country = st.text_input("Country")
 continent = st.selectbox("Continent", ["Africa", "America", "Asia", "Europe", "Oceania"])
 hemisphere = st.selectbox("Hemisphere", ["Northern", "Southern"])
 
-hdi_rank = st.number_input("HDI Rank (2021)", min_value=1.0)
-
+hdi_rank = st.number_input(
+    "HDI Rank (2021)",
+    min_value=1.0,
+    help="Human Development Index (HDI) Rank measures a country's development based on life expectancy, education, and income. A lower rank means higher human development."
+)
 st.subheader("Inequality (2015–2020)")
 col1, col2, col3 = st.columns(3)
 
